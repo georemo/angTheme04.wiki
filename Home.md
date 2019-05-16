@@ -1,4 +1,4 @@
-Initial loading of desktop:<br>
+### Initial loading of desktop:
 index.html <br>
 -> app.component.ts<br>
 -> templateUrl: './app.component.html'<br>
@@ -10,7 +10,7 @@ Initial content for the main container is loaded via<br>
 `MaincontainerComponent::ngOnInit()`
 desktop is always loaded by `DesktopComponent::load(menuItem);`<br>
 Where menu item is an object with elements that forms a page.<br>
-menuItem Structure:<br>
+### menuItem Structure:<br>
 `const menuData = {`
       `title: 'Home',`
       `href: '#',`
