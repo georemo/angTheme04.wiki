@@ -1,4 +1,4 @@
-### Initial loading of desktop:
+### Initial loading of desktop area:
 index.html <br>
 -> app.component.ts<br>
 -> templateUrl: './app.component.html'<br>
