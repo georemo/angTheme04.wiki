@@ -1,0 +1,1 @@
+Below are some issues that have creeped in Angular as we try to integrate JQuety codes into the project
