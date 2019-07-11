@@ -15,6 +15,7 @@ Review loadDesktop() Strategy<br>
     - Option 3: https://blog.bitsrc.io/how-to-build-dynamic-components-in-angular-6-41f50abddc64<br>
         - source code: git clone https://github.com/rajatgeekyants/hero.git<br>
     - checkout https://bit.dev how is sharable components done?<br>
+- Option 4:<br>
     - working plugin architecture examples:<br> 
         1. <comp>/Documents/angular/plugins/stakoverflow discussion/dynamic-module-loading-master/<br>
         2. <comp>/Documents/angular/plugins/stakoverflow discussion/angular-plugin-example-master/<br>
